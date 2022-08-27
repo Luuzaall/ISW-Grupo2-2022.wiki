@@ -1,4 +1,4 @@
-= Documento de estilo de código: Angular
+= Estilos de código: Angular
 
 Este artículo es una versión resumida de la guía de estilo del sitio web oficial de Angular, con algo de contenido eliminado / agregado. Además, el texto original explica los motivos de cada especificación y hay ejemplos. Haga clic para ver el texto original si es necesario: https://angular.io/guide/styleguide
 
